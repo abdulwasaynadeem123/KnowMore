@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="KnowMore — discover useful websites, AI tools, technology tips and practical guides for students and creators.">
+<meta name="theme-color" content="#f7f8fc">
+<title>KnowMore — Discover More. Know More.</title>
+<style>
+:root{--ink:#151a2d;--muted:#667085;--line:#e8eaf1;--bg:#f7f8fc;--blue:#5145e5;--card:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{height:76px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:#ffffffd9;backdrop-filter:blur(12px);position:sticky;top:0;z-index:5}.nav{display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;font-size:1.35rem;letter-spacing:-.7px}.brand span{color:var(--blue)}nav{display:flex;gap:26px;color:#555d72;font-size:.94rem}nav a:hover{color:var(--blue)}.navbtn,.primary{background:var(--blue);color:white;padding:10px 17px;border-radius:11px;font-weight:650}
+.hero{padding:88px 0 62px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#e9e8ff 0,transparent 62%)}.eyebrow{display:inline-block;color:var(--blue);background:#eeedff;border:1px solid #dedcff;padding:5px 12px;border-radius:99px;font-size:.8rem;font-weight:700}.hero h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.04;letter-spacing:-3px;margin:20px 0 16px}.hero h1 em{font-style:normal;color:var(--blue)}.hero p{max-width:620px;margin:0 auto;color:var(--muted);font-size:1.1rem}.search{margin:30px auto 0;max-width:580px;display:flex;gap:8px;background:white;padding:7px;border:1px solid var(--line);border-radius:15px;box-shadow:0 12px 35px #20264a0c}.search input{flex:1;min-width:0;border:0;outline:0;padding:10px 12px;font:inherit}.search button{border:0;cursor:pointer}
+main{padding:28px 0 80px}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin:24px 0}.sectionhead h2{font-size:1.8rem;letter-spacing:-1px;margin:0}.sectionhead p{color:var(--muted);margin:3px 0 0}.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}.filter{border:1px solid var(--line);background:white;border-radius:99px;padding:8px 14px;color:#535b70;cursor:pointer;font:inherit;font-size:.88rem}.filter.active,.filter:hover{background:#eeedff;color:var(--blue);border-color:#d8d5ff}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:22px;transition:.2s;min-height:225px}.card:hover{transform:translateY(-3px);box-shadow:0 14px 35px #20264a0d}.tag{font-size:.76rem;font-weight:750;color:var(--blue);background:#f0efff;padding:5px 9px;border-radius:7px}.card h3{font-size:1.2rem;line-height:1.3;margin:18px 0 8px}.card p{color:var(--muted);font-size:.94rem;margin:0 0 18px}.read{font-weight:700;font-size:.9rem;color:var(--blue)}.empty{display:none;text-align:center;padding:40px;color:var(--muted);grid-column:1/-1}
+.adslot{margin:35px 0;border:1px dashed #cfd3df;border-radius:14px;padding:20px;text-align:center;color:#9299aa;font-size:.8rem;letter-spacing:.08em;background:#ffffff80}
+.about{margin-top:70px;padding:42px;border-radius:22px;background:#171b31;color:white;display:flex;justify-content:space-between;gap:25px;align-items:center}.about h2{font-size:1.8rem;margin:0 0 8px}.about p{color:#c2c7d7;margin:0;max-width:620px}.about a{white-space:nowrap;background:white;color:#242744;padding:11px 17px;border-radius:10px;font-weight:700}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}nav{gap:13px}.about{padding:30px;align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}header{height:66px}nav{display:none}.hero{padding:66px 0 48px}.hero h1{letter-spacing:-2px}.grid{grid-template-columns:1fr}.sectionhead{align-items:flex-start;flex-direction:column}.about{padding:25px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">Know<span>More</span></a><nav><a href="#explore">Explore</a><a href="#categories">Categories</a><a href="#about">About</a></nav><a class="navbtn" href="#explore">Explore articles</a></div></header>
+<section class="hero"><div class="wrap"><span class="eyebrow">Ideas, tools & practical knowledge</span><h1>Discover More.<br><em>Know More.</em></h1><p>Clear, useful guides to help you find better tools, understand technology and make smarter moves online.</p><form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Search articles and topics…" aria-label="Search articles"><button class="primary" type="submit">Search</button></form></div></section>
+<main class="wrap" id="explore">
+<div class="sectionhead"><div><h2>Explore KnowMore</h2><p>Useful reads. No unnecessary noise.</p></div></div>
+<div class="filters" id="categories"><button class="filter active" data-category="All">All topics</button><button class="filter" data-category="Useful Websites">Useful Websites</button><button class="filter" data-category="AI Tools">AI Tools</button><button class="filter" data-category="Technology">Technology</button><button class="filter" data-category="Online Business">Online Business</button><button class="filter" data-category="Student Zone">Student Zone</button><button class="filter" data-category="How-to Guides">How-to Guides</button></div>
+<div class="grid" id="articleGrid">
+<article class="card" data-category="AI Tools"><span class="tag">AI Tools</span><h3>How to choose the right AI tool for a task</h3><p>A practical framework for comparing tools by quality, privacy, limits and cost.</p><a class="read" href="#about">Coming soon →</a></article>
+<article class="card" data-category="Useful Websites"><span class="tag">Useful Websites</span><h3>Useful websites worth bookmarking</h3><p>A curated collection of websites that can make everyday digital tasks easier.</p><a class="read" href="#about">Coming soon →</a></article>
+<article class="card" data-category="Student Zone"><span class="tag">Student Zone</span><h3>Free digital resources for students</h3><p>Explore learning, research and productivity resources with free options.</p><a class="read" href="#about">Coming soon →</a></article>
+<article class="card" data-category="Technology"><span class="tag">Technology</span><h3>Tech concepts explained simply</h3><p>Understand the technology behind the apps and services you use.</p><a class="read" href="#about">Coming soon →</a></article>
+<article class="card" data-category="Online Business"><span class="tag">Online Business</span><h3>Online business basics: start with the fundamentals</h3><p>Learn about value, audiences, business models and realistic first steps.</p><a class="read" href="#about">Coming soon →</a></article>
+<article class="card" data-category="How-to Guides"><span class="tag">How-to Guides</span><h3>Step-by-step guides that save time</h3><p>Straightforward walkthroughs for common digital tasks and workflows.</p><a class="read" href="#about">Coming soon →</a></article>
+<div class="empty" id="emptyState">No matching articles found. Try another search.</div>
+</div>
+<div class="adslot" aria-label="Advertisement placeholder">ADVERTISEMENT SPACE · ADS MAY APPEAR HERE AFTER APPROVAL</div>
+<section class="about" id="about"><div><h2>Knowledge should be useful.</h2><p>KnowMore is being built to make technology, online opportunities and learning easier to understand — with practical information you can actually use.</p></div><a href="#explore">Explore topics</a></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> KnowMore. All rights reserved.</span><span>Discover More. Know More.</span></div></footer>
+<script>
+const cards=[...document.querySelectorAll('.card')],filters=[...document.querySelectorAll('.filter')],input=document.getElementById('searchInput');let category='All';
+function update(){let q=input.value.trim().toLowerCase(),shown=0;cards.forEach(card=>{let ok=(category==='All'||card.dataset.category===category)&&card.innerText.toLowerCase().includes(q);card.style.display=ok?'block':'none';if(ok)shown++});document.getElementById('emptyState').style.display=shown?'none':'block'}
+filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));btn.classList.add('active');category=btn.dataset.category;update()}));
+document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();update()});input.addEventListener('input',update);document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
